@@ -1,0 +1,1 @@
+What are main characteristics of arrays?
